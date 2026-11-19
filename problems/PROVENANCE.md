@@ -23,5 +23,13 @@ The pointwise mock compiler and the worked reduction example pass as well. `expe
 is byte-identical to the previous set, and the pinned reductions' IR text is unchanged.
 The set has not been run on an RTX 4090.
 
-The hidden set uses the same tool with `--hidden` (IR + meta only) against a private
-expression file.
+## Hidden set (released after the event)
+
+The 11 problems in `hidden/` are the hidden evaluation set, published unchanged after the event. They
+were generated with the same tool, release and target as the open set, from
+`tools/expressions_hidden.py`:
+
+    python tools/generate.py tools/expressions_hidden.py --emmy <emmy> --out problems/hidden
+
+During the event, compilers saw only the IR and `meta.json` of these problems (`--hidden`
+packaging).

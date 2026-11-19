@@ -71,6 +71,9 @@ runs unchanged; [problems/PROVENANCE.md](problems/PROVENANCE.md)
 says how they were generated and checked. The hidden evaluation set contains more problems of the *same kinds* —
 different shapes and ops, no surprise concepts.
 
+**The hidden set is now public.** Since the event has ended, its 11 problems are in `problems/hidden/`, in the
+same format as the open ones; `submit.py` finds them by name (for example `python submit.py h_p1_sub out.ptx`).
+
 ## Submitting
 
 Submit at [riftstack.ai/hackathon/submit](https://riftstack.ai/hackathon/submit) before
@@ -106,7 +109,7 @@ The video decides prize eligibility, as described above.
 ## Repo map
 
 ```
-problems/     the open set (15 problems)
+problems/     the open set (15 problems); the hidden set (11) is in problems/hidden/
 examples/     hand-written PTX with comments mapping each block back to the IR
 submit.py     one-command test: compile + run + check against expected outputs
 docs/API.md   the runner API, if you want to call it directly
